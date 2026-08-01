@@ -1,0 +1,81 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🌹 Our Story</title>
+<link rel="stylesheet" href="style.css"></head><body>
+
+<div id="s1" class="slide active">
+<h1>🌹 Our Story</h1>
+<p><b>🎵 Before we begin...</b></p>
+<p>Press <b>Play</b>, put on your earphones, then unlock our little story. ❤️</p>
+
+<audio controls>
+    <source src="music/nallai-allai.mp3" type="audio/mpeg">
+</audio>
+
+<br><br>
+
+<input id="pw" type="password" placeholder="23082009">
+<button onclick="unlock()">Unlock</button>
+<p id="msg"></p>
+</div>
+
+<div id="slides" style="display:none">
+
+<section class="slide active2">
+<h1>💐 Happy Girlfriend's Day</h1>
+<p>For the most beautiful girl in my life ❤️</p>
+<button onclick="next()">Next ➜</button>
+</section>
+
+<section class="slide">
+<img src="images/photo1.jpg" class="hero">
+<h1>❤️ 217 Beautiful Days ❤️</h1>
+<p>217 days of happiness.<br>217 days of laughter.<br>And hopefully... a lifetime more.</p>
+<button onclick="prev()">⬅</button>
+<button onclick="next()">➡</button>
+</section>
+
+<section class="slide">
+<h2>📸 Our Memories</h2>
+<div class="grid">
+<img src="images/photo2.jpg"><img src="images/photo3.jpg"><img src="images/photo4.jpg">
+</div>
+<p>In this short period of time, we've created so many beautiful memories together. ❤️</p>
+<button onclick="prev()">⬅</button>
+<button onclick="next()">➡</button>
+</section>
+
+<section class="slide">
+<h2>😂 Chaos • Laughter • Love</h2>
+<div class="grid">
+<img src="images/photo5.jpg"><img src="images/photo6.jpg"><img src="images/photo7.jpg">
+</div>
+<p>There was chaos. There was laughter. There was love.</p>
+<button onclick="prev()">⬅</button>
+<button onclick="next()">➡</button>
+</section>
+
+<section class="slide">
+<h2>💌 A Letter From My Heart</h2>
+<div class="letter">
+Till this very day, my love for you continues to grow stronger with every passing moment.<br><br>
+Thank you for everything you've done for me, sayang. Thank you for always understanding me and loving me.<br><br>
+I'll always be here for you whenever you need me.<br><br>
+Happy Girlfriend's Day, my love ❤️<br><br>
+If I had the chance to choose again... I'd still choose you. Every single time.
+</div>
+<button onclick="prev()">⬅</button>
+<button onclick="next()">➡</button>
+</section>
+
+<section class="slide">
+<h1>🌙 Thank You For Watching Our Story</h1>
+<h2>Directed by ❤️ Your Baby</h2>
+<p>Always Yours 🌹</p>
+<audio controls><source src="music/nallai-allai.mp3"></audio>
+<button onclick="prev()">⬅</button>
+</section>
+
+</div>
+<script src="script.js"></script>
+</body></html>
